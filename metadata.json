@@ -1,0 +1,6 @@
+{
+  "name": "Team Fiber Fitness Studio",
+  "description": "Strength training, group classes, and personal coaching at Team Fiber Fitness Studio in Kelambakkam, Chennai 603103.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
